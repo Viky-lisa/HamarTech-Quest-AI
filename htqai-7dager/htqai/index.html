@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HamarTech Quest AI 2027 – Teknologifestival i Hamar</title>
+  <meta name="description"
+    content="HamarTech Quest AI 2027: 7 dager med teknologi, gaming og kreative utfordringer i Hamar fra 7. juli 2027. For deg mellom 13 og 30 år.">
+  <meta property="og:title" content="HamarTech Quest AI 2027">
+  <meta property="og:description" content="Utforsk teknologi. Løs oppdrag. Bygg fremtiden.">
+  <meta name="theme-color" content="#0A192F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="assets/logo%202.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Hopp til innhold</a>
+
+  <header class="nav" id="top">
+    <div class="wrap navin">
+      <a href="#hjem" class="brand"><img src="assets/logo%202.png" alt="HamarTech Quest AI logo" width="44"
+          height="44"><span>HamarTech<br><b>Quest AI</b></span></a>
+      <button class="burger" id="burger" aria-label="Meny" aria-expanded="false"
+        aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" aria-label="Hovedmeny">
+        <ul>
+          <li><a href="#hjem">Hjem</a></li>
+          <li><a href="#om">Om arrangementet</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#stasjoner">Stasjoner</a></li>
+          <li><a href="#kart">Hamar-kart</a></li>
+          <li><a href="#lag">Lag og konkurranser</a></li>
+          <li><a href="#faq">Frequently Asked Questions</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a class="btn sm" href="#pamelding">MELD DEG PÅ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hjem">
+      <div class="wrap herogrid">
+        <div>
+          <p class="eyebrow">Teknologifestival · Hamar · 13–30 år</p>
+          <h1>HAMARTECH<br>QUEST AI <span class="grad">2027</span></h1>
+          <p class="sub">Explore technology. Solve challenges. Create the future.</p>
+          <p class="lead">Opplev 7 dager med teknologi, gaming, kreativitet og spennende utfordringer i Hamar. Utforsk
+            byen, besøk ulike stasjoner, samarbeid med andre og konkurrer om å bli årets Quest-vinnere!</p>
+          <div class="cta"><a class="btn lg" href="#program">SE PROGRAMMET</a><a class="btn lg alt"
+              href="#pamelding">MELD DEG PÅ</a></div>
+          <ul class="facts">
+            <li>
+              <div><small>Dato</small><b>7. juli 2027</b></div>
+            </li>
+            <li>
+              <div><small>Daglig</small><b>10:00–16:00</b></div>
+            </li>
+            <li>
+              <div><small>Sted</small><b>Hamar, Norge</b></div>
+            </li>
+            <li>
+              <div><small>Varighet</small><b>7 dager</b><em>7.–13. juli 2027</em></div>
+            </li>
+          </ul>
+        </div>
+        <div class="heroart" aria-hidden="true">
+          <img src="assets/logo%201.png" alt="" class="herologo">
+          <svg viewBox="0 0 400 300" class="skyline">
+            <defs>
+              <linearGradient id="hg" x1="0" x2="1">
+                <stop offset="0" stop-color="#00E5FF" />
+                <stop offset="1" stop-color="#7B2CBF" />
+              </linearGradient>
+            </defs>
+            <path d="M0 230 Q100 200 200 230 T400 225 V300 H0Z" fill="#12315a" />
+            <path d="M0 255 Q100 235 200 255 T400 250 V300 H0Z" fill="#0d2442" />
+            <g fill="none" stroke="url(#hg)" stroke-width="3">
+              <path d="M40 225 V185 L60 170 L80 185 V225" />
+              <path d="M110 225 V160 H150 V225" />
+              <path d="M180 225 Q230 130 280 225" />
+              <path d="M300 225 V175 L330 150 L360 175 V225" />
+            </g>
+          </svg>
+          <span class="chip c1">Game Arena</span><span class="chip c2">Code Lab</span><span class="chip c3">Logic
+            Quest</span>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="countdown" id="countdown">
+          <h2 class="cdh">Nedtelling til 7. juli 2027, kl. 10:00</h2>
+          <div class="cds">
+            <div><b id="cd-d">--</b><span>dager</span></div>
+            <div><b id="cd-h">--</b><span>timer</span></div>
+            <div><b id="cd-m">--</b><span>min</span></div>
+            <div><b id="cd-s">--</b><span>sek</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="om" class="sec">
+      <div class="wrap">
+        <h2 class="h2">Om arrangementet</h2>
+        <p class="intro">HamarTech Quest AI er en teknologifestival der du ikke bare ser på utstillinger – du løser
+          oppdrag rundt i Hamar sammen med laget ditt.</p>
+        <div class="cards4">
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Hva er det?</h3>
+            <p>En Quest gjennom Hamar med 7 stasjoner innen koding, gaming, kreativitet, logikk og samarbeid.</p>
+          </article>
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Hvorfor?</h3>
+            <p>For å gjøre teknologi tilgjengelig, morsomt og sosialt for unge i Hamar-regionen.</p>
+          </article>
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Hva lærer du?</h3>
+            <p>Programmering, spilldesign, kreativ teknologi, logisk tenkning og samarbeid.</p>
+          </article>
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Hvordan fungerer det?</h3>
+            <p>Du får et lag og en rute. På hver stasjon løser dere oppdrag og tjener poeng. Til slutt møtes alle lag i
+              finalene.</p>
+          </article>
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Hvem kan delta?</h3>
+            <p>Alle mellom 13 og 30 år. Ingen forkunnskaper kreves. Under 18 år: foresattes samtykke.</p>
+          </article>
+          <article class="card"><span class="ic"><img src="assets/logo%202.png" alt=""></span>
+            <h3>Utforsk Hamar</h3>
+            <p>Stasjonene ligger spredt i byen, slik at du også blir kjent med Hamar.</p>
+          </article>
+        </div>
+        <ol class="steps">
+          <li><b>1</b>Meld deg på</li>
+          <li><b>2</b>Møt opp på Tech Welcome Hub kl. 10:00</li>
+          <li><b>3</b>Få lag og rute</li>
+          <li><b>4</b>Løs oppdrag og samle poeng</li>
+          <li><b>5</b>Delta i finalene</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="program" class="sec alt">
+      <div class="wrap">
+        <h2 class="h2">Program – 7 dager</h2>
+        <p class="intro">Hver dag har eget tema, egne stasjoner og egne oppgaver. Velg dag for å se detaljene.</p>
+        <div class="toolbar"><label class="chk"><input type="checkbox" id="editMode"> Arrangørmodus (rediger
+            program)</label></div>
+        <div class="daytabs" id="dayTabs" role="tablist" aria-label="Velg dag"></div>
+        <div class="daypanel" id="dayPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="stasjoner" class="sec">
+      <div class="wrap">
+        <h2 class="h2">Stasjoner</h2>
+        <p class="intro">7 stasjoner med hver sin identitet. Stedene er <b>foreslåtte</b> og ikke offisielt bekreftet.
+        </p>
+        <div class="filters" id="stFilter"></div>
+        <div class="grid3" id="stGrid"></div>
+      </div>
+    </section>
+
+    <section id="kart" class="sec alt">
+      <div class="wrap">
+        <h2 class="h2">Hamar-kart</h2>
+        <p class="intro">Ekte kart (OpenStreetMap). Velg dag og lag for å se dagens rute – dag 1 viser rekkefølgen fra
+          oppmøte kl. 10:00.</p>
+        <div class="toolbar">
+          <label>Dag <select id="mapDay"></select></label>
+          <label>Lag <select id="mapTeam"></select></label>
+          <button class="btn sm" id="mapReset">Vis alle stasjoner</button>
+        </div>
+        <div class="mapwrap">
+          <div id="map" role="application" aria-label="Kart over Hamar med stasjoner"></div>
+          <aside class="route card" id="routeBox"></aside>
+        </div>
+        <p class="note">Koordinater og adresser er foreslåtte og redigerbare i <code>js/data.js</code>.</p>
+      </div>
+    </section>
+
+    <section id="lag" class="sec">
+      <div class="wrap">
+        <h2 class="h2">Lag og konkurranser</h2>
+        <div class="grid4" id="teamGrid"></div>
+        <div class="two">
+          <div class="card">
+            <h3>Resultattavle</h3>
+            <p class="muted" id="lbNote">Ingen poeng registrert ennå. Poeng legges inn av arrangør under konkurransen.
+            </p>
+            <div id="leaderboard"></div>
+            <label class="chk"><input type="checkbox" id="scoreEdit"> Arrangør: juster poeng</label>
+          </div>
+          <div class="card">
+            <h3>Poengsystem</h3>
+            <table class="tbl" id="pointsTbl"></table>
+          </div>
+        </div>
+        <h3 class="h3">Finalene på de tre siste stasjonene</h3>
+        <div class="grid3" id="finals"></div>
+        <div class="card fair">
+          <h3>Rettferdig konkurranse</h3>
+          <p id="fair"></p>
+          <p><b>Vinner:</b> Kåres på Grand Final Arena (Station 7) siste dag. Awards Ceremony avslutter Questen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pamelding" class="sec alt">
+      <div class="wrap">
+        <h2 class="h2">Påmelding</h2>
+        <div class="banner" id="modeBanner" role="status"></div>
+        <div class="two">
+          <form class="card form" id="regForm" novalidate>
+            <label>Fullt navn *<input name="name" required autocomplete="name"><small class="err"></small></label>
+            <label>E-post *<input name="email" type="email" required autocomplete="email"><small
+                class="err"></small></label>
+            <label>Alder * (13–30)<input name="age" type="number" min="13" max="30" required><small
+                class="err"></small></label>
+            <label>Telefon (valgfritt)<input name="phone" type="tel" autocomplete="tel"><small
+                class="err"></small></label>
+            <fieldset>
+              <legend>Foretrukne dager *</legend>
+              <div id="daysPick" class="daypick"></div>
+              <small class="err" id="daysErr"></small>
+            </fieldset>
+            <label>Lagpreferanse (valgfritt)<select name="team">
+                <option value="">Ingen preferanse</option>
+              </select></label>
+            <label>Tilgjengelighetsbehov (valgfritt)<textarea name="access" rows="2" maxlength="500"></textarea></label>
+            <div id="guardian" hidden class="guardian">
+              <p><b>Under 18 år:</b> foresatt må samtykke.</p>
+              <label>Foresattes navn *<input name="gname"><small class="err"></small></label>
+              <label>Foresattes e-post *<input name="gemail" type="email"><small class="err"></small></label>
+              <label class="chk"><input type="checkbox" name="gconsent"> Jeg er foresatt og samtykker til deltakelse og
+                behandling av barnets opplysninger. *</label>
+              <small class="err"></small>
+            </div>
+            <label class="chk"><input type="checkbox" name="consent"> Jeg samtykker til relevant arrangementsinformasjon
+              og har lest <a href="#" data-open="privacy">personvernerklæringen</a>. *</label>
+            <small class="err"></small>
+            <button class="btn lg" type="submit" id="regBtn">MELD DEG PÅ</button>
+            <div id="regMsg" role="status" aria-live="polite"></div>
+          </form>
+          <div class="card">
+            <h3>Arrangør-dashboard</h3>
+            <p class="muted">Tall hentes fra lagrede påmeldinger.</p>
+            <div class="kpis" id="kpis"></div>
+            <h4>Påmeldte per dag (plasser: <span id="capLbl"></span>/dag)</h4>
+            <div id="dayBars" class="bars"></div>
+            <h4>Lagfordeling</h4>
+            <div id="teamBars" class="bars"></div>
+            <h4>Status</h4>
+            <div id="statusBox"></div>
+            <button class="btn sm alt" id="refreshDash">Oppdater</button>
+            <button class="btn sm alt" id="exportBtn">Eksporter CSV</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galleri" class="sec">
+      <div class="wrap">
+        <h2 class="h2">Galleri</h2>
+        <p class="intro">
+        <div class="filters" id="galFilter"></div>
+        <div class="gal" id="gal"></div>
+      </div>
+    </section>
+
+   <section id="faq" class="sec alt">
+  <div class="wrap narrow">
+    <h2 class="h2">Frequently Asked Questions</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+    <section id="kontakt" class="sec">
+      <div class="wrap two">
+        <div>
+          <h2 class="h2">Kontakt</h2>
+          <p><b>Prosjektansvarlig:</b> Viktoriia Mamchenko</p>
+          <p><b>E-post:</b> <a href="mailto:vikmam05@innlandetfylke.no">vikmam05@innlandetfylke.no</a></p>
+          <p class="social">
+            <a class="btn sm alt" id="ig" href="#" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn sm alt" id="tt" href="#" target="_blank" rel="noopener">Snapchat</a>
+          </p>
+        </div>
+        <form class="card form" id="contactForm" novalidate>
+          <label>Navn *<input name="cname" required><small class="err"></small></label>
+          <label>E-post *<input name="cemail" type="email" required><small class="err"></small></label>
+          <label>Emne *<input name="subject" required><small class="err"></small></label>
+          <label>Melding *<textarea name="message" rows="4" required></textarea><small class="err"></small></label>
+          <button class="btn" type="submit">SEND</button>
+          <div id="cMsg" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© 2027 HamarTech Quest AI – skoleprosjekt (VG1 IT og Medieproduksjon). Stedene er foreslått og ikke
+        bekreftet.</span>
+      <a href="#" data-open="privacy">Personvern</a>
+    </div>
+  </footer>
+
+  <button id="toTop" class="fab top" aria-label="Til toppen" hidden>↑</button>
+  <button id="chatFab" class="fab chat" aria-label="Åpne Quest Helper">Quest Helper</button>
+  <section id="chat" class="chatbox" hidden aria-label="Quest Helper chat">
+    <header><b>QUEST HELPER</b><span><button id="chatClear" title="Tøm chat">Tøm</button><button id="chatClose"
+          aria-label="Lukk">✕</button></span></header>
+    <div id="chatLog" aria-live="polite"></div>
+    <div id="chatSug"></div>
+    <form id="chatForm"><input id="chatIn" placeholder="Spør om program, stasjoner, poeng…" autocomplete="off"
+        aria-label="Melding"><button class="btn sm">Send</button></form>
+  </section>
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+    <div class="mbox"><button class="mx" id="mClose" aria-label="Lukk">✕</button>
+      <div id="mBody"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
